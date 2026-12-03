@@ -1,1 +1,170 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6e9e5"><meta name="description" content="Velvet Beauty — colour, confidence, your own rules."><title>Velvet Beauty — Your Beauty, Your Rules</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head><body><div class="ribbon">A LITTLE EXTRA LOVE — FREE MINI WITH ORDERS OVER $85</div><header><a class="logo" href="#">velvet<span>beauty.</span><small>BEAUTY, WITHOUT RULES</small></a><nav><a href="#shop">Shop all</a><a href="#routine">The routine</a><a href="#about">Our mood</a></nav><div class="actions"><button id="search-open" aria-label="Search">⌕</button><button id="bag-open">BAG <b id="count">0</b></button><button id="menu" aria-label="Menu">☰</button></div></header><main><section class="hero"><div class="hero-copy"><p class="eyebrow">YOUR FACE. YOUR CANVAS.</p><h1>Make room<br>for <em>more you.</em></h1><p>Colour that plays. Skincare that cares. Beauty that feels like yours — every single day.</p><a class="pill-button" href="#shop">FIND YOUR FAVOURITES <span>↗</span></a><div class="hero-stamp">GOOD<br>ENERGY<br>ONLY <span>✳</span></div></div><div class="hero-visual"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1300&q=88" alt="Beauty editorial makeup portrait"><div class="hero-caption">THE EVERYDAY GLOW EDIT / 01</div></div></section><section class="ticker"><div>GLOW YOUR WAY ✳ COLOUR OUTSIDE THE LINES ✳ SKIN FIRST, ALWAYS ✳ GLOW YOUR WAY ✳ COLOUR OUTSIDE THE LINES ✳</div></section><section class="shop section" id="shop"><div class="heading"><div><p class="eyebrow">THE VELVET EDIT</p><h2>Your new <em>obsessions.</em></h2></div><p>Little rituals. Big main-character energy. Meet the products that make getting ready feel like the best part of your day.</p></div><div class="categories"><button class="active" data-category="All">Everything</button><button data-category="Complexion">Complexion</button><button data-category="Lips">Lips</button><button data-category="Eyes">Eyes</button><button data-category="Skincare">Skincare</button></div><div id="products" class="product-grid"></div></section><section class="routine" id="routine"><div class="routine-image"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1100&q=85" alt="Beauty skincare products and textures"></div><div class="routine-copy"><p class="eyebrow">A SOFTER KIND OF SELF-CARE</p><h2>Skin first.<br><em>Always.</em></h2><p>Good makeup starts with feeling good in your skin. Keep your routine simple, give your skin a little patience, and let the fun part follow.</p><a href="#shop" class="under-link">BUILD YOUR EVERYDAY EDIT ↗</a></div></section><section class="mood section" id="about"><p class="eyebrow">A NOTE FROM VELVET</p><h2>There is no one way<br>to be <em>beautiful.</em></h2><p>Some days are soft and minimal. Some days are a full beat and a bold lip. We are here for all of it. Velvet Beauty is a self-initiated concept built around playful colour, feel-good rituals and the freedom to define beauty on your own terms.</p><div class="mood-photos"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=85" alt="Beauty portrait"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=85" alt="Makeup products"><img src="https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=700&q=85" alt="Makeup palette and beauty tools"></div></section><section class="newsletter"><div><p class="eyebrow">THE GOOD BEAUTY CLUB</p><h2>Love a little<br><em>letter from us?</em></h2></div><form id="newsletter"><input type="email" placeholder="Your email address" required aria-label="Email address"><button>COUNT ME IN ↗</button></form><small>Demo signup only — no emails are sent.</small></section></main><footer><a class="logo" href="#">velvet<span>beauty.</span><small>BEAUTY, WITHOUT RULES</small></a><p>For every version of you.</p><div><a href="#shop">Shop</a><a href="#routine">Routine</a><a href="admin.html">Studio preview</a></div><small>© 2026 VELVET BEAUTY · SELF-INITIATED WEBSITE CONCEPT</small></footer><div class="shade" id="shade"></div><aside class="drawer" id="drawer"><div class="drawer-head"><h2>Your beauty bag <i id="bag-count">0</i></h2><button id="bag-close">×</button></div><div id="bag-items"></div><div class="drawer-foot"><div><span>SUBTOTAL</span><b id="total">$0</b></div><button id="checkout">CONTINUE TO CHECKOUT ↗</button><small>Concept checkout only. No payment is taken.</small></div></aside><div class="modal" id="modal"><button id="modal-close">×</button><div id="detail"></div></div><div class="search" id="search"><button id="search-close">×</button><input id="search-input" placeholder="Find your favourite…"></div><div class="toast" id="toast"></div><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff3ec">
+<meta name="description" content="Velvet Beauty: bold colour, kind skincare and tools that make getting ready the best part of your day.">
+<title>Velvet Beauty | Colour that plays. Skin that glows.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="styles.css"><script defer src="app.js"></script>
+</head>
+<body>
+<div class="promo"><span>Free mini lip balm with every order over $60</span><span class="hide-s">Free returns within 30 days</span><span class="hide-s">Demo store. Nothing is real.</span></div>
+<header class="top">
+<button class="link menu" aria-expanded="false" aria-label="Menu">Menu</button>
+<a class="logo" href="#top">velvet<i>beauty</i></a>
+<nav class="nav" aria-label="Main"><a href="#shop">Shop</a><a href="#shades">Shade finder</a><a href="#look">The look</a><a href="#sets">Sets</a><a href="#club">Club</a><a href="#journal">Journal</a></nav>
+<div class="acts"><button class="link" id="so">Search</button><button class="link wl">Saved <b id="wc">0</b></button><button class="bag-btn" id="bo">Bag <b id="bc">0</b></button></div>
+</header>
+<div class="search" id="search" hidden><input id="q" type="search" placeholder="Search lipstick, blush, serum…" aria-label="Search"><button class="link" id="sc">Close</button></div>
+
+<main id="top">
+<section class="hero">
+<div class="hero-t">
+<p class="pill-tag">New season, new face</p>
+<h1>Make room for <em>more you.</em></h1>
+<p class="lede">Twenty products for colour that plays and skin that glows. Easy to blend, easy to love, made for every shade and every mood.</p>
+<div class="cta"><a class="btn cherry" href="#shop">Shop the edit</a><a class="btn line" href="#shades">Find my shade</a></div>
+<div class="trust"><span><b>4.8</b> average rating</span><span><b>50+</b> shades</span><span><b>Vegan</b> + cruelty-free</span></div>
+</div>
+<div class="hero-v">
+<figure class="f1"><img data-u="heroA" data-w="900" alt="Model wearing bold red lipstick and gold hoops"></figure>
+<figure class="f2"><img data-u="lip4" data-w="600" alt="Three lipsticks on a pink background"></figure>
+<figure class="f3"><img data-u="blush" data-w="600" alt="Makeup brush with coral blush powder"></figure>
+<div class="sticker s1">Tried, tested &amp; <b>obsessed</b></div>
+<div class="sticker s2">New<br><b>Cherry Bomb</b></div>
+</div>
+</section>
+
+<section class="marq" aria-hidden="true"><div><span>Colour outside the lines</span><span>Skin first, always</span><span>Your face, your rules</span><span>Glow your way</span><span>Colour outside the lines</span><span>Skin first, always</span><span>Your face, your rules</span><span>Glow your way</span></div></section>
+
+<section class="sec">
+<div class="head"><h2>Shop by category</h2><p>Six ways into your new favourite routine.</p></div>
+<div class="cats">
+<a href="#shop" data-cat="Lips" class="cat c1"><img data-u="lip2" data-w="700" alt=""><span>Lips</span></a>
+<a href="#shop" data-cat="Eyes" class="cat c2"><img data-u="pal2" data-w="700" alt=""><span>Eyes</span></a>
+<a href="#shop" data-cat="Complexion" class="cat c3"><img data-u="blush" data-w="700" alt=""><span>Complexion</span></a>
+<a href="#shop" data-cat="Tools" class="cat c4"><img data-u="brush2" data-w="700" alt=""><span>Tools</span></a>
+<a href="#shop" data-cat="Skincare" class="cat c5"><img data-u="serum" data-w="700" alt=""><span>Skincare</span></a>
+<a href="#shop" data-cat="Sets" class="cat c6"><img data-u="kit3" data-w="700" alt=""><span>Sets &amp; gifts</span></a>
+</div>
+</section>
+
+<section class="sec" id="shop">
+<div class="head"><h2>The Velvet edit</h2><p>Bestsellers, new arrivals and everything in between.</p></div>
+<div class="tools"><div class="filters" id="filters" role="group" aria-label="Filter"><button class="f on" data-f="All">Everything</button><button class="f" data-f="Lips">Lips</button><button class="f" data-f="Eyes">Eyes</button><button class="f" data-f="Complexion">Complexion</button><button class="f" data-f="Tools">Tools</button><button class="f" data-f="Skincare">Skincare</button><button class="f" data-f="Sets">Sets</button></div>
+<label class="sort">Sort <select id="sort"><option value="feat">Featured</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option><option value="rate">Top rated</option></select></label></div>
+<p class="count" id="count" aria-live="polite"></p>
+<div class="grid" id="grid"></div>
+</section>
+
+<section class="spot">
+<div class="spot-img"><img id="spot-img" data-u="lip1" data-w="1000" alt="Velvet Lip Soufflé"><span class="spot-tag">Best loved</span></div>
+<div class="spot-t">
+<p class="pill-tag">Product spotlight</p>
+<h2>Velvet Lip Soufflé</h2>
+<p class="rate">★★★★★ <span>4.9 from 1,284 reviews</span></p>
+<p>A soft-focus lip colour with a cushiony feel and a blurred, just-bitten finish. Comfortable for eight hours, kind to lips, and easy to layer.</p>
+<p class="sw-label">Shade: <b id="sw-name">Rose</b></p>
+<div class="swatches" id="swatches"></div>
+<ul class="ticks"><li>Cushiony, non-sticky feel</li><li>Hydrating hyaluronic complex</li><li>Vegan and fragrance-free</li></ul>
+<button class="btn cherry" id="spot-add">Add to bag, $24</button>
+</div>
+</section>
+
+<section class="sec" id="shades">
+<div class="finder">
+<div><h2>Find your perfect lip shade</h2><p>Pick your undertone and the mood you're after. We'll show you where to start.</p>
+<p class="sw-label">Undertone</p><div class="chips" id="ut"><button data-ut="warm">Warm</button><button data-ut="cool">Cool</button><button data-ut="neutral">Neutral</button></div>
+<p class="sw-label">Mood</p><div class="chips" id="mood"><button data-mood="soft">Soft and natural</button><button data-mood="bold">Bold and loud</button><button data-mood="glossy">Glossy and fun</button></div></div>
+<div class="fres" id="fres" aria-live="polite"><p class="muted">Choose an undertone and a mood to see your matches.</p></div>
+</div>
+</section>
+
+<section class="sec" id="look">
+<div class="look">
+<div class="look-img"><img data-u="heroA" data-w="1000" alt="The Cherry Bomb look"></div>
+<div class="look-t"><p class="pill-tag">Get the look</p><h2>Main character, <em>five minutes.</em></h2><p>A flushed cheek, a lifted lash and a punchy cherry lip. Everything you need for the look, in three easy steps.</p>
+<div id="look-items"></div>
+<button class="btn cherry" id="look-add">Add the whole look, $63</button></div>
+</div>
+</section>
+
+<section class="sec" id="sets">
+<div class="head"><h2>Sets that save</h2><p>Gift-ready, bundle-friendly and always a little cheaper together.</p></div>
+<div class="sets" id="setgrid"></div>
+</section>
+
+<section class="skin">
+<div class="skin-img"><img data-u="mask" data-w="1100" alt="Facial treatment with a cream mask"></div>
+<div class="skin-t"><h2>Skin first.<br><em>Always.</em></h2><p>Good makeup starts with skin that feels good. Our skincare is simple, soothing and made to sit under colour without fuss.</p>
+<div class="skin-grid"><div><b>Hydrate</b><span>Hyaluronic complex in every serum and cream.</span></div><div><b>Soothe</b><span>Calming oat and aloe, no fragrance, no fuss.</span></div><div><b>Protect</b><span>Barrier-friendly formulas for daily wear.</span></div><div><b>Prep</b><span>Silky textures that help colour glide.</span></div></div>
+<a class="btn dark" href="#shop" data-cat="Skincare">Shop skincare</a></div>
+</section>
+
+<section class="stats"><div><b>1.2M</b><span>happy faces</span></div><div><b>50+</b><span>shades across the range</span></div><div><b>100%</b><span>vegan formulas</span></div><div><b>30</b><span>day happiness guarantee</span></div></section>
+
+<section class="sec" id="reviews">
+<div class="head"><h2>Loved out loud</h2><p>Real words from our community. (Illustrative reviews for this concept.)</p></div>
+<div class="revs">
+<blockquote><p class="rate">★★★★★</p><p>The lip soufflé is the only thing I reach for. Comfortable, pretty and it survives lunch.</p><cite>Chioma A., verified buyer</cite></blockquote>
+<blockquote><p class="rate">★★★★★</p><p>That blush! Melts into my skin and gives the most natural flush. Already ordered a second shade.</p><cite>Dana R., verified buyer</cite></blockquote>
+<blockquote><p class="rate">★★★★★</p><p>My go-to gift set. Everyone I've given it to has asked where it's from.</p><cite>Priya S., verified buyer</cite></blockquote>
+<blockquote><p class="rate">★★★★☆</p><p>Gorgeous palette, shades blend like a dream. I wish it came with a bigger mirror.</p><cite>Lena M., verified buyer</cite></blockquote>
+</div>
+</section>
+
+<section class="sec" id="ugc">
+<div class="head"><h2>#VelvetFace</h2><p>Tag us for a chance to be featured.</p></div>
+<div class="ugc">
+<img data-u="heroB" data-w="600" alt=""><img data-u="gloss" data-w="600" alt=""><img data-u="heroC" data-w="600" alt=""><img data-u="glitter" data-w="600" alt=""><img data-u="lipsnose" data-w="600" alt=""><img data-u="lipgreen" data-w="600" alt="">
+</div>
+</section>
+
+<section class="sec" id="club">
+<div class="club">
+<div><p class="pill-tag light">Velvet Club</p><h2>Join free. Earn on everything.</h2><p>One point for every dollar, double points on your birthday, and early access to every drop.</p><a class="btn butter" href="#news">Join the club</a></div>
+<div class="tiers"><div><b>Petal</b><span>Free to join. 1 point per $1, birthday gift.</span></div><div><b>Rose</b><span>$150 a year. Free shipping, early access.</span></div><div><b>Velvet</b><span>$400 a year. Surprise gifts, 2x points days.</span></div></div>
+</div>
+</section>
+
+<section class="sec" id="journal">
+<div class="head"><h2>The Velvet journal</h2><a class="ulink" href="#journal">Read all stories</a></div>
+<div class="posts">
+<article><div class="pimg"><img data-u="heroC" data-w="800" alt=""></div><small>How to</small><h3>A five-minute face for busy mornings</h3><p>Tint, blush, mascara, balm. Done and out the door.</p></article>
+<article><div class="pimg"><img data-u="glitter" data-w="800" alt=""></div><small>Trends</small><h3>Glitter lips are back, and wearable</h3><p>Three ways to wear sparkle without the fuss.</p></article>
+<article><div class="pimg"><img data-u="mask" data-w="800" alt=""></div><small>Skin</small><h3>Prep like a pro: your pre-makeup routine</h3><p>What to apply, and in which order.</p></article>
+</div>
+</section>
+
+<section class="sec" id="faq">
+<div class="head"><h2>Good to know</h2></div>
+<div class="faq">
+<details open><summary>Are your products vegan and cruelty-free?</summary><p>Yes. Every formula is vegan and none of our products are tested on animals.</p></details>
+<details><summary>How do I choose my shade?</summary><p>Use our shade finder above, or order a swatch set. Not right? Return it within 30 days.</p></details>
+<details><summary>How long does delivery take?</summary><p>Standard delivery takes 3 to 5 working days. Express is 1 to 2. (Demo information.)</p></details>
+<details><summary>Can I return opened products?</summary><p>Yes. If you don't love it, send it back within 30 days for a refund or exchange.</p></details>
+<details><summary>Do you ship internationally?</summary><p>We deliver to 30 countries. Duties and taxes are shown at checkout.</p></details>
+</div>
+</section>
+
+<section class="sec news" id="news"><div><h2>Get 15% off your first order</h2><p>Join the list for launches, tips and surprises.</p></div>
+<form id="nf"><div class="field"><input id="em" type="email" placeholder="Your email address" required aria-label="Email"><button class="btn cherry">Sign me up</button></div><p class="msg" aria-live="polite"></p><small>Demo form. Nothing is sent or saved.</small></form></section>
+</main>
+
+<footer class="foot">
+<div class="fb"><a class="logo" href="#top">velvet<i>beauty</i></a><p>Beauty, without rules. For every version of you.</p></div>
+<div><h4>Shop</h4><a href="#shop" data-cat="Lips">Lips</a><a href="#shop" data-cat="Eyes">Eyes</a><a href="#shop" data-cat="Complexion">Complexion</a><a href="#shop" data-cat="Skincare">Skincare</a><a href="#sets">Sets</a></div>
+<div><h4>Help</h4><a href="#faq">Delivery</a><a href="#faq">Returns</a><a href="#faq">Shade help</a><a href="#faq">Contact us</a></div>
+<div><h4>Velvet</h4><a href="#club">Velvet Club</a><a href="#journal">Journal</a><a href="admin.html">Studio preview</a></div>
+<div><h4>Follow</h4><a href="#ugc">Instagram</a><a href="#ugc">TikTok</a><a href="#ugc">Pinterest</a></div>
+<small>© 2026 Velvet Beauty. A website design concept. No orders, payments or data are processed.</small>
+</footer>
+
+<div class="veil" id="veil" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag" aria-hidden="true"><div class="dh"><h2>Your bag</h2><button class="link" id="bx">Close</button></div>
+<div class="free"><span id="ft"></span><div class="meter"><i id="mt"></i></div></div>
+<div class="items" id="items"></div><div class="db"><div class="sub"><span>Subtotal</span><b id="sub">$0</b></div><button class="btn cherry wide" id="co">Checkout (demo)</button><small>No payment is taken.</small></div></aside>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Product details" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body></html>
